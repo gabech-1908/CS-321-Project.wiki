@@ -13,4 +13,6 @@ Feature List:
 7. Income management
 
 Story Board for user stories below:
+<img width="2000" height="1545" alt="Storyboard-Template pdf" src="https://github.com/user-attachments/assets/2fe9a34c-72dc-4ba9-a7a1-a65611490b18" />
+
 
