@@ -15,4 +15,13 @@ Feature List:
 Story Board for user stories below:
 <img width="2000" height="1545" alt="Storyboard-Template pdf" src="https://github.com/user-attachments/assets/2fe9a34c-72dc-4ba9-a7a1-a65611490b18" />
 
+## Challenges Faced During MVP Development
 
+1. Java Swing Navigation Complexity
+Java swing doesn't provide built in page navigation, as a result we had to manually transition between our pages by controlling panel visibility.
+2. Formatting Issues
+As Java Swing is new to us, we had formatting issues at the beginning of the UI development. We fixed this using structured layouts instead of relying on default placement.
+3. Building Pie Chart Without Libraries
+We implemented a pie chart using Java2D instead of using libraries. This was challenging since we had to calculate slice proportions, then convert them to angles, and render them manually using paintComponent.
+4. Asset Path inconsistency Across Machines
+We encountered issues loading the logo across different computers when pulled off of GitHub. A few team members ran the project from different working directories causing file paths to break. To address this, we implemented fallback logic to check multiple file paths and to display an error warning if the logo image isn't found in the directory.
