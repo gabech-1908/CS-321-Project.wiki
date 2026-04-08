@@ -25,3 +25,22 @@ As Java Swing is new to us, we had formatting issues at the beginning of the UI 
 We implemented a pie chart using Java2D instead of using libraries. This was challenging since we had to calculate slice proportions, then convert them to angles, and render them manually using paintComponent.
 4. Asset Path inconsistency Across Machines
 We encountered issues loading the logo across different computers when pulled off of GitHub. A few team members ran the project from different working directories causing file paths to break. To address this, we implemented fallback logic to check multiple file paths and to display an error warning if the logo image isn't found in the directory.
+
+## Implementation Summary
+- Main.java  
+  Initializes the application window (JFrame), creates the main container panel, and loads all pages into the app.
+
+- LoginPage.java  
+  Handles user login by collecting username and password input and controlling the transition to the home page upon successful authentication.
+
+- HomePage.java  
+  Serves as the main navigation hub, providing buttons to access the weekly overview, monthly overview, or sign out of the application.
+
+- WeeklyOverviewPage.java  
+  Displays a weekly breakdown of spending, including daily placeholders and a calculated weekly average.
+
+- MonthlyOverviewPage.java  
+  Shows a monthly summary of spending, including total expenses and a visual breakdown of categories.
+
+- PieChartPanel.java  
+  Custom JPanel responsible for rendering a pie chart visualization of spending categories using Java graphics.
