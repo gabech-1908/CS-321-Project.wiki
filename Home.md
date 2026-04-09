@@ -26,7 +26,7 @@ We implemented a pie chart using Java2D instead of using libraries. This was cha
 4. Asset Path inconsistency Across Machines
 We encountered issues loading the logo across different computers when pulled off of GitHub. A few team members ran the project from different working directories causing file paths to break. To address this, we implemented fallback logic to check multiple file paths and to display an error warning if the logo image isn't found in the directory.
 
-##Revised Use Case Diagram Sprint 1
+## Revised Use Case Diagram Sprint 1
 
 ![IMG_6656](https://github.com/user-attachments/assets/dfdec86e-20a3-41e6-a9a7-241998510287)
 
