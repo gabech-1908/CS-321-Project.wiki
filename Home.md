@@ -13,7 +13,7 @@ Feature List:
 7. Income management
 
 Story Board for user stories below:
-<img width="2000" height="1545" alt="Storyboard-Template pdf" src="https://github.com/user-attachments/assets/2fe9a34c-72dc-4ba9-a7a1-a65611490b18" />
+<img width="1000" height="773" alt="Storyboard-Template pdf" src="https://github.com/user-attachments/assets/2fe9a34c-72dc-4ba9-a7a1-a65611490b18" />
 <img width="1215" height="1620" alt="image" src="https://github.com/user-attachments/assets/a23835ec-107c-47a1-8634-1f2b3071053b" />
 ## Challenges Faced During MVP Development
 
