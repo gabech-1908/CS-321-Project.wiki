@@ -14,7 +14,7 @@ Feature List:
 
 Story Board for user stories below:
 <img width="2000" height="1545" alt="Storyboard-Template pdf" src="https://github.com/user-attachments/assets/2fe9a34c-72dc-4ba9-a7a1-a65611490b18" />
-
+<img width="1215" height="1620" alt="image" src="https://github.com/user-attachments/assets/a23835ec-107c-47a1-8634-1f2b3071053b" />
 ## Challenges Faced During MVP Development
 
 1. Java Swing Navigation Complexity
@@ -28,7 +28,6 @@ We encountered issues loading the logo across different computers when pulled of
 
 ## Revised Use Case Diagram Sprint 1
 <img width="1070" height="570" alt="image" src="https://github.com/user-attachments/assets/4f54fd61-d249-4305-961f-861b1168a2ab" />
-<img width="1215" height="1620" alt="image" src="https://github.com/user-attachments/assets/a23835ec-107c-47a1-8634-1f2b3071053b" />
 
 
 
