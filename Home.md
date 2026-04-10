@@ -29,7 +29,7 @@ We encountered issues loading the logo across different computers when pulled of
 ## Revised Use Case Diagram Sprint 1
 
 ![IMG_6656](https://github.com/user-attachments/assets/dfdec86e-20a3-41e6-a9a7-241998510287)
-
+<img width="1070" height="570" alt="image" src="https://github.com/user-attachments/assets/4f54fd61-d249-4305-961f-861b1168a2ab" />
 
 
 
