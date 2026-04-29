@@ -55,21 +55,28 @@ The changes we made to our app were just additions to the existing code. We adde
 ## Technology Used
 We used Java, Swing, awt, Flatlaf, and Sqllite. Java is for the controller/app. Swing, awt, and Flatlaf are mostly for the view/UI. Sqllite is for the model/database. 
 
-## Contriutions and Design Decisions
-Shafiya:
--
+## Contributions
 Madison: 
 - SubscriptionPage.java (100%) and subscription page design document
 - IncomePage.java (100%) and income page design document
 - SpendingPage.java (100%) and spending page design document
 - Database.java (80%)(created the database file and started the storing of data)
 - Homepage.java (30%) (tabs for weekly and mothly overview and buttons) and home page design sequence document
+
+Shafiya:
+
 Matthew:
-- 
+
 Walter:
-- 
+
 Gabriela:
--
+
+## Document Designs
+<img width="392" height="317" alt="image" src="https://github.com/user-attachments/assets/e85d3d3d-6908-47dd-808a-b3e84fd7a1ca" />
+<img width="437" height="262" alt="image" src="https://github.com/user-attachments/assets/e241514e-18b5-4484-a25a-f4e17d42f914" />
+<img width="364" height="290" alt="image" src="https://github.com/user-attachments/assets/c0064e8b-7759-454c-b295-3add37a40eca" />
+<img width="455" height="310" alt="image" src="https://github.com/user-attachments/assets/9e65592c-a400-48c1-a508-326dc4a403e8" />
+
 
 ## Software Reuse
 
