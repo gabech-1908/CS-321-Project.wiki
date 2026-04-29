@@ -47,7 +47,6 @@ We encountered issues loading the logo across different computers when pulled of
 
 - PieChartPanel.java  
   Custom JPanel responsible for rendering a pie chart visualization of spending categories using Java graphics.
-## Design Documents
 
 ## Change Log
 The changes we made to our app were just additions to the existing code. We added a database, buttons so users can manually input their income and spending, a sign up page, and now we don't have the hardcoded values anymore, we have calculations happening based off of inputs from the user. These changes were identified after the last project deliverable and we needed to add logic behind the UI, and with that logic comes places for inputs to go as well. 
