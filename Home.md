@@ -29,26 +29,6 @@ We encountered issues loading the logo across different computers when pulled of
 ## Revised Use Case Diagram Sprint 1
 <img width="1070" height="570" alt="image" src="https://github.com/user-attachments/assets/4f54fd61-d249-4305-961f-861b1168a2ab" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Implementation Summary
 - Main.java  
   Initializes the application window (JFrame), creates the main container panel, and loads all pages into the app.
@@ -67,3 +47,31 @@ We encountered issues loading the logo across different computers when pulled of
 
 - PieChartPanel.java  
   Custom JPanel responsible for rendering a pie chart visualization of spending categories using Java graphics.
+## Design Documents
+
+## Change Log
+The changes we made to our app were just additions to the existing code. We added a database, buttons so users can manually input their income and spending, a sign up page, and now we don't have the hardcoded values anymore, we have calculations happening based off of inputs from the user. These changes were identified after the last project deliverable and we needed to add logic behind the UI, and with that logic comes places for inputs to go as well. 
+
+## Technology Used
+We used Java, Swing, awt, Flatlaf, and Sqllite. Java is for the controller/app. Swing, awt, and Flatlaf are mostly for the view/UI. Sqllite is for the model/database. 
+
+## Contriutions and Design Decisions
+Shafiya:
+-
+Madison: 
+- SubscriptionPage.java (100%) and subscription page design document
+- IncomePage.java (100%) and income page design document
+- SpendingPage.java (100%) and spending page design document
+- Database.java (80%)(created the database file and started the storing of data)
+- Homepage.java (30%) (tabs for weekly and mothly overview and buttons) and home page design sequence document
+Matthew:
+- 
+Walter:
+- 
+Gabriela:
+-
+
+## Software Reuse
+
+## In class demo
+https://docs.google.com/presentation/d/1h8E87wLWa_ZiWP-6YdClyL8pv2ETz7tY1O1GS9iuh_E/edit?usp=sharing 
