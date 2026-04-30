@@ -102,6 +102,15 @@ Walter:
 - **LoginPage.java** (40%) - Fixed login authentication and page transition logic
 
 Gabriela:
+- AddSavingGoalsPage(15%) 
+  - Implemented the Sign out and back to homepage button
+- Tracking Spending (15%)
+  - Implemented the Sign out and back to homepage button
+-Database (20%)
+  - Implemented deleting subscription
+  - implemented deleting spending
+  - implemented the closing the connection from database
+
 
 ## Document Designs
 <img width="392" height="317" alt="image" src="https://github.com/user-attachments/assets/e85d3d3d-6908-47dd-808a-b3e84fd7a1ca" />  \
