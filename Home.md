@@ -93,6 +93,10 @@ Matthew:
 - **SignUpPage.java** (100%)
     - Rebuilt layout to improve UI
     - Replaced text components with proper JLabel s
+- **TrackSavingsPage.java** (100%)
+    - Added home page and sign out buttons
+- **AddSavingGoalsPage.java** (100%)
+    - Added home page and sign out buttons
 
 Walter:
 
