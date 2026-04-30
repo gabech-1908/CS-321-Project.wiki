@@ -55,7 +55,8 @@ The changes we made to our app were just additions to the existing code. We adde
 We used the model-view-controller design method. We used Java, Swing, awt, Flatlaf, and Sqllite. Java is for the controller/app. Swing, awt, and Flatlaf are mostly for the view/UI. Sqllite is for the model/database. 
 
 ## Contributions
-Work was distributed based on frontend (UI), backend (database), and integration tasks and issues. Each member focused on specific components and collaborated where necessary.
+Work was distributed based on frontend (UI), backend (database), and integration tasks and issues. Each member focused on specific components and collaborated where necessary. 
+
 Madison: 
 - SubscriptionPage.java (100%) 
     - Implemented UI and logic for adding subscriptions
