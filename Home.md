@@ -52,15 +52,27 @@ We encountered issues loading the logo across different computers when pulled of
 The changes we made to our app were just additions to the existing code. We added a database, buttons so users can manually input their income and spending, a sign up page, and now we don't have the hardcoded values anymore, we have calculations happening based off of inputs from the user. These changes were identified after the last project deliverable and we needed to add logic behind the UI, and with that logic comes places for inputs to go as well. 
 
 ## Technology Used
-We used Java, Swing, awt, Flatlaf, and Sqllite. Java is for the controller/app. Swing, awt, and Flatlaf are mostly for the view/UI. Sqllite is for the model/database. 
+We used the model-view-controller design method. We used Java, Swing, awt, Flatlaf, and Sqllite. Java is for the controller/app. Swing, awt, and Flatlaf are mostly for the view/UI. Sqllite is for the model/database. 
 
 ## Contributions
+Work was distributed based on frontend (UI), backend (database), and integration tasks and issues. Each member focused on specific components and collaborated where necessary.
 Madison: 
-- SubscriptionPage.java (100%) and subscription page design document
-- IncomePage.java (100%) and income page design document
-- SpendingPage.java (100%) and spending page design document
-- Database.java (80%)(created the database file and started the storing of data)
-- Homepage.java (30%) (tabs for weekly and mothly overview and buttons) and home page design sequence document
+- SubscriptionPage.java (100%) 
+    - Implemented UI and logic for adding subscriptions
+    - Based it off of the subscription page class diagram
+- IncomePage.java (100%) 
+    - Impelmented UI and logic for managing Income
+    - Based implementation off of income page design document
+- SpendingPage.java (100%) 
+    - Implemented UI and logic for managing spending
+    - Based implementation off of spending page class diagram
+- Database.java (80%)
+    - Implemented the database and model for the system
+    - Implemented the intital tables for storing manual inputs 
+- Homepage.java (30%)
+    - Implemented tabs for weekly and montly overview
+    - Implemented buttons for adding subscriptions, income, and spending
+    - Based implementation off of the Home Page design sequence diagram
 
 Shafiya:
 - TrackSavingsPage.java (100%)
@@ -75,13 +87,30 @@ Walter:
 Gabriela:
 
 ## Document Designs
-<img width="392" height="317" alt="image" src="https://github.com/user-attachments/assets/e85d3d3d-6908-47dd-808a-b3e84fd7a1ca" />
-<img width="437" height="262" alt="image" src="https://github.com/user-attachments/assets/e241514e-18b5-4484-a25a-f4e17d42f914" />
-<img width="364" height="290" alt="image" src="https://github.com/user-attachments/assets/c0064e8b-7759-454c-b295-3add37a40eca" />
-<img width="455" height="310" alt="image" src="https://github.com/user-attachments/assets/9e65592c-a400-48c1-a508-326dc4a403e8" />
+<img width="392" height="317" alt="image" src="https://github.com/user-attachments/assets/e85d3d3d-6908-47dd-808a-b3e84fd7a1ca" />  \
+This diagram represents the structure of subscriptionPage and how the input is handled and shown. Implemented in subscriptionPage.java \
+Created by: Madison  \
+Verified by: Shafiya\
+\
+<img width="437" height="262" alt="image" src="https://github.com/user-attachments/assets/e241514e-18b5-4484-a25a-f4e17d42f914" />  \
+This diagram represents the structure of the incomePage and how the the income is handled. Implemented in incomePage.java  \
+Created by: Madison  \
+Verified by: Gabriela  
+\
+<img width="364" height="290" alt="image" src="https://github.com/user-attachments/assets/c0064e8b-7759-454c-b295-3add37a40eca" />  \
+This diagram represents the structure of the spendingPage and how the spending inputs are handled. Implemented in spendingPage.java  \
+Created by: Madison  \
+Verified by: Walter  
+\
+<img width="455" height="310" alt="image" src="https://github.com/user-attachments/assets/9e65592c-a400-48c1-a508-326dc4a403e8" />  \
+This sequence diagram represents a user navigating to the home page. Implemetned in homePage.java  \
+Created by: Madison  \
+Verified by: Matthew
+
 
 
 ## Software Reuse
+No external code or components were resued in our financial app. All functionality was implemented by the group, we have full control over the system and design. Now we can better understand the system build because we implemented it. This approach was beneficial because it helped our understanding of the technology we used. 
 
 ## In class demo
 https://docs.google.com/presentation/d/1h8E87wLWa_ZiWP-6YdClyL8pv2ETz7tY1O1GS9iuh_E/edit?usp=sharing 
