@@ -63,7 +63,11 @@ Madison:
 - Homepage.java (30%) (tabs for weekly and mothly overview and buttons) and home page design sequence document
 
 Shafiya:
-
+- TrackSavingsPage.java (100%)
+- WeeklyOverviewPage.java (60%)
+- HomePage.java (40%)
+- LoginPage.java (60%)
+- SignUpPage.java (100%)
 Matthew:
 
 Walter:
