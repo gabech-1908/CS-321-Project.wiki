@@ -84,8 +84,7 @@ Matthew:
 
 Walter:
 
-- PieChartPanel.java (100%) 
-- Implemented custom pie chart using Java2D, manually calculates slice angles from spending and subscription data and renders them using `paintComponent`
+- **PieChartPanel.java** (100%) - Implemented custom pie chart using Java2D, manually calculates slice angles from spending and subscription data and renders them using `paintComponent`
 - **MonthlyOverviewPage.java** (60%) - Implemented monthly spending summary page showing total expenses, collaborated with Matthew
 - **WeeklyOverviewPage.java** (60%) - Contributed to weekly breakdown UI showing spending by day, collaborated with Matthew
 - **LoginPage.java** (40%) - Fixed login authentication and page transition logic
