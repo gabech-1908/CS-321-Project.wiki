@@ -81,7 +81,18 @@ Shafiya:
 - HomePage.java (40%)
 - LoginPage.java (60%)
 - SignUpPage.java (100%)
+
 Matthew:
+- **HomePage.java** (100%)
+    - Replaced GroupLayout with a BorderLayout header to prevent overlap and properly center the title
+    - Improved UI sizing and placement
+    - Improved logo scaling
+- **LoginPage.java** (100%)
+    - Replaced JText Area with JLabel to match SignUpPage
+    - Cleaned up layout spacing and other UI alignment issues
+- **SignUpPage.java** (100%)
+    - Rebuilt layout to improve UI
+    - Replaced text components with proper JLabel s
 
 Walter:
 
