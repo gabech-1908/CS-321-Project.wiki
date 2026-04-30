@@ -96,10 +96,13 @@ Matthew:
 
 Walter:
 
-- **PieChartPanel.java** (100%) - Implemented custom pie chart using Java2D, manually calculates slice angles from spending and subscription data and renders them using `paintComponent`
-- **MonthlyOverviewPage.java** (60%) - Implemented monthly spending summary page showing total expenses, collaborated with Matthew
-- **WeeklyOverviewPage.java** (60%) - Contributed to weekly breakdown UI showing spending by day, collaborated with Matthew
-- **LoginPage.java** (40%) - Fixed login authentication and page transition logic
+- **PieChartPanel.java** (100%) - Implemented custom pie chart using Java2D without any chart libraries. Manually calculated slice angles, rendered slices using paintComponent, and added a legend with percentages.
+- **MonthlyOverviewPage.java** (60%) - Implemented monthly overview screen and integrated it into the app navigation. Collaborated with Matthew.
+- **WeeklyOverviewPage.java** (60%) - Contributed to weekly breakdown UI showing spending by day. Collaborated with Matthew.
+- **HomePage.java** (30%) - Connected monthly and weekly overview pages into navigation flow, UI consistency improvements.
+- **LoginPage.java** (40%) - Fixed login to authenticate against the database instead of hardcoded credentials. Added logo display with fallback path logic.
+- **Database.java** (20%) - Added user authentication, user isolation via user_id filtering, and admin seed account.
+- **SignUpPage.java** (20%) - Wired signup form to database to create real user accounts.
 
 Gabriela:
 - AddSavingGoalsPage(15%) 
