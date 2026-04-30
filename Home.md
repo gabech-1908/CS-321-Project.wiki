@@ -76,11 +76,11 @@ Madison:
     - Based implementation off of the Home Page design sequence diagram
 
 Shafiya:
-- TrackSavingsPage.java (100%)
+- TrackSavingsPage.java (90%)
 - WeeklyOverviewPage.java (60%)
 - HomePage.java (40%)
 - LoginPage.java (60%)
-- SignUpPage.java (100%)
+- SignUpPage.java (80%)
 
 Matthew:
 - **HomePage.java** (100%)
